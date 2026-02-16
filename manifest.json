@@ -1,0 +1,9 @@
+{
+	"id": "mobile-link-inserter",
+	"name": "Mobile Link Inserter",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Mobile-friendly modal for inserting Markdown links with clipboard and selection support.",
+	"author": "Cooper Bell",
+	"isDesktopOnly": false
+}

@@ -1,0 +1,47 @@
+/* Hide the modal close button and title bar */
+.mobile-link-inserter-container .modal-close-button {
+	display: none;
+}
+
+.mobile-link-inserter-container .modal-title {
+	display: none;
+}
+
+.mobile-link-inserter-modal {
+	padding: 0.5em;
+}
+
+.mobile-link-inserter-modal .setting-item {
+	border-top: none;
+	padding-top: 0.2em;
+	padding-bottom: 0.2em;
+}
+
+.mobile-link-inserter-modal .setting-item-info {
+	flex: 0 0 auto;
+	width: 100%;
+	margin-bottom: 0.15em;
+}
+
+.mobile-link-inserter-modal .setting-item-name {
+	font-size: 0.85em;
+}
+
+.mobile-link-inserter-modal .setting-item-description {
+	display: none;
+}
+
+.mobile-link-inserter-modal .setting-item-control {
+	width: 100%;
+}
+
+.mobile-link-inserter-modal .setting-item-control input[type="text"] {
+	width: 100%;
+}
+
+.mobile-link-inserter-modal .modal-button-container {
+	display: flex;
+	justify-content: flex-end;
+	gap: 0.5em;
+	margin-top: 0.5em;
+}
